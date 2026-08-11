@@ -1,3 +1,4 @@
+package GestorJugadoresM;
 import java.util.Scanner;
 
 class GestorJugadoresModular {

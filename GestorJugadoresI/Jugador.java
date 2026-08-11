@@ -1,3 +1,4 @@
+package GestorJugadoresI;
 class Jugador {
     String Nombres;
     String Apellidos;
